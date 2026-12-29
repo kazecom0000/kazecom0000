@@ -1,15 +1,14 @@
-
-# Hi, I'm Kaze
+# 👋Hi, I'm Kaze
 
 Student / Tech Enthusiast
 
-## About Me
+## ✌️About Me
 
 - I live in Japan.
 - I'm interested in web development, AI, and automation.
 - I like open-source software.
 
-## Tech Stack
+## 📖My Skills
 
 [![Languages](https://skillicons.dev/icons?i=python,ts,js,html,css)](https://skillicons.dev)
 
@@ -17,9 +16,9 @@ Student / Tech Enthusiast
 
 [![Environment](https://skillicons.dev/icons?i=windows,linux,raspberrypi,arduino)](https://skillicons.dev)
 
-## GitHub Stats
+## 📈GitHub Stats
 
 <div align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kazecom0000&show_icons=true&theme=transparent&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kazecom0000&layout=compact&theme=transparent&hide_border=true" />
 </div>
